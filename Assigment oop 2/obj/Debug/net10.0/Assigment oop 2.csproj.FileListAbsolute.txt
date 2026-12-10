@@ -1,0 +1,4 @@
+D:\Games\C# rout\Assigment oop 2\Assigment oop 2\obj\Debug\net10.0\Assigment oop 2.GeneratedMSBuildEditorConfig.editorconfig
+D:\Games\C# rout\Assigment oop 2\Assigment oop 2\obj\Debug\net10.0\Assigment oop 2.AssemblyInfoInputs.cache
+D:\Games\C# rout\Assigment oop 2\Assigment oop 2\obj\Debug\net10.0\Assigment oop 2.AssemblyInfo.cs
+D:\Games\C# rout\Assigment oop 2\Assigment oop 2\obj\Debug\net10.0\Assigment oop 2.csproj.CoreCompileInputs.cache
